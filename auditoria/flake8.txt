@@ -1,0 +1,79 @@
+hidroextrator/engine.py:1:80: E501 line too long (84 > 79 characters)
+hidroextrator/engine.py:39:80: E501 line too long (88 > 79 characters)
+hidroextrator/engine.py:52:27: E231 missing whitespace after ','
+hidroextrator/engine.py:52:42: E231 missing whitespace after ','
+hidroextrator/engine.py:52:65: E231 missing whitespace after ','
+hidroextrator/engine.py:52:70: E231 missing whitespace after ','
+hidroextrator/engine.py:52:79: E231 missing whitespace after ','
+hidroextrator/engine.py:52:80: E501 line too long (89 > 79 characters)
+hidroextrator/engine.py:53:27: E231 missing whitespace after ','
+hidroextrator/engine.py:53:41: E231 missing whitespace after ','
+hidroextrator/engine.py:53:64: E231 missing whitespace after ','
+hidroextrator/engine.py:53:68: E231 missing whitespace after ','
+hidroextrator/engine.py:53:77: E231 missing whitespace after ','
+hidroextrator/engine.py:53:80: E501 line too long (87 > 79 characters)
+hidroextrator/engine.py:75:80: E501 line too long (84 > 79 characters)
+hidroextrator/engine.py:129:80: E501 line too long (81 > 79 characters)
+hidroextrator/engine.py:147:80: E501 line too long (83 > 79 characters)
+hidroextrator/engine.py:149:80: E501 line too long (92 > 79 characters)
+hidroextrator/engine.py:150:80: E501 line too long (86 > 79 characters)
+hidroextrator/engine.py:164:80: E501 line too long (88 > 79 characters)
+hidroextrator/engine.py:169:80: E501 line too long (91 > 79 characters)
+hidroextrator/engine.py:174:80: E501 line too long (95 > 79 characters)
+hidroextrator/engine.py:184:80: E501 line too long (116 > 79 characters)
+hidroextrator/engine.py:197:80: E501 line too long (89 > 79 characters)
+hidroextrator/engine.py:201:80: E501 line too long (92 > 79 characters)
+hidroextrator/engine.py:206:80: E501 line too long (83 > 79 characters)
+hidroextrator/engine.py:207:80: E501 line too long (83 > 79 characters)
+hidroextrator/engine.py:215:9: E306 expected 1 blank line before a nested definition, found 0
+hidroextrator/engine.py:218:80: E501 line too long (90 > 79 characters)
+hidroextrator/engine.py:234:80: E501 line too long (85 > 79 characters)
+hidroextrator/engine.py:236:80: E501 line too long (98 > 79 characters)
+hidroextrator/engine.py:238:80: E501 line too long (101 > 79 characters)
+hidroextrator/engine.py:239:80: E501 line too long (87 > 79 characters)
+hidroextrator/engine.py:254:80: E501 line too long (85 > 79 characters)
+hidroextrator/engine.py:256:80: E501 line too long (88 > 79 characters)
+hidroextrator/engine.py:258:80: E501 line too long (138 > 79 characters)
+hidroextrator/engine.py:259:80: E501 line too long (88 > 79 characters)
+hidroextrator/engine.py:267:80: E501 line too long (80 > 79 characters)
+hidroextrator/engine.py:268:80: E501 line too long (97 > 79 characters)
+hidroextrator/plugin.py:7:80: E501 line too long (81 > 79 characters)
+hidroextrator/plugin.py:47:80: E501 line too long (80 > 79 characters)
+hidroextrator/plugin.py:50:80: E501 line too long (96 > 79 characters)
+hidroextrator/plugin.py:52:80: E501 line too long (122 > 79 characters)
+hidroextrator/plugin.py:56:80: E501 line too long (108 > 79 characters)
+hidroextrator/plugin.py:77:80: E501 line too long (122 > 79 characters)
+hidroextrator/plugin.py:80:80: E501 line too long (84 > 79 characters)
+hidroextrator/plugin.py:93:80: E501 line too long (84 > 79 characters)
+hidroextrator/plugin.py:131:80: E501 line too long (141 > 79 characters)
+hidroextrator/plugin.py:149:80: E501 line too long (90 > 79 characters)
+hidroextrator/plugin.py:164:80: E501 line too long (117 > 79 characters)
+hidroextrator/plugin.py:184:13: E306 expected 1 blank line before a nested definition, found 0
+hidroextrator/plugin.py:193:80: E501 line too long (88 > 79 characters)
+hidroextrator/plugin.py:202:80: E501 line too long (95 > 79 characters)
+hidroextrator/plugin.py:203:80: E501 line too long (97 > 79 characters)
+hidroextrator/plugin.py:204:80: E501 line too long (86 > 79 characters)
+hidroextrator/plugin.py:206:80: E501 line too long (100 > 79 characters)
+hidroextrator/plugin.py:209:20: E231 missing whitespace after ':'
+hidroextrator/plugin.py:209:54: E231 missing whitespace after ':'
+hidroextrator/plugin.py:209:80: E501 line too long (96 > 79 characters)
+hidroextrator/plugin.py:209:87: E231 missing whitespace after ':'
+hidroextrator/plugin.py:210:76: E231 missing whitespace after ':'
+hidroextrator/plugin.py:210:80: E501 line too long (116 > 79 characters)
+hidroextrator/plugin.py:210:107: E231 missing whitespace after ':'
+hidroextrator/plugin.py:212:19: E231 missing whitespace after ':'
+hidroextrator/plugin.py:212:37: E231 missing whitespace after ':'
+hidroextrator/plugin.py:212:71: E231 missing whitespace after ':'
+hidroextrator/plugin.py:212:80: E501 line too long (89 > 79 characters)
+hidroextrator/plugin.py:213:28: E231 missing whitespace after ':'
+hidroextrator/plugin.py:213:42: E231 missing whitespace after ':'
+hidroextrator/plugin.py:220:80: E501 line too long (146 > 79 characters)
+hidroextrator/plugin.py:236:80: E501 line too long (80 > 79 characters)
+hidroextrator/smoothing.py:19:80: E501 line too long (84 > 79 characters)
+hidroextrator/smoothing.py:40:80: E501 line too long (111 > 79 characters)
+hidroextrator/smoothing.py:50:80: E501 line too long (81 > 79 characters)
+hidroextrator/smoothing.py:58:80: E501 line too long (82 > 79 characters)
+hidroextrator/smoothing.py:59:80: E501 line too long (81 > 79 characters)
+hidroextrator/smoothing.py:67:80: E501 line too long (93 > 79 characters)
+hidroextrator/smoothing.py:69:80: E501 line too long (90 > 79 characters)
+hidroextrator/threshold.py:9:80: E501 line too long (84 > 79 characters)

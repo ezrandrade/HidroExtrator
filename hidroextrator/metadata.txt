@@ -1,0 +1,24 @@
+[general]
+name=HidroExtrator
+version=0.4.7
+description=Extracts stream networks, drainage basins and modeled headwater points from a DEM into one GeoPackage.
+description[pt_BR]=Extrai rede de drenagem, bacias e cabeceiras estimadas de um MDE e grava as três camadas em um GeoPackage.
+about=Select a DEM, inspect its resolution and flow accumulation thresholds, then extract three vector layers using D8 routing. Optional smoothing maintains shared basin boundaries. Uses NumPy and GDAL/OGR Python bindings supplied with QGIS. The interface is in Brazilian Portuguese.
+about[pt_BR]=Calcula o escoamento D8, mostra a resolução e os limiares do MDE e extrai bacias, canais e nascentes estimadas. Permite suavização com preservação de divisas. Utiliza NumPy e GDAL/OGR do ambiente Python do QGIS.
+author=Esdras de Lima Andrade
+email=esdras.andrade@igdema.ufal.br
+qgisMinimumVersion=3.44
+qgisMaximumVersion=4.99
+supportsQt6=True
+homepage=https://github.com/ezrandrade/HidroExtrator#readme
+repository=https://github.com/ezrandrade/HidroExtrator
+tracker=https://github.com/ezrandrade/HidroExtrator/issues
+license=GPL-3.0-or-later
+icon=icon.png
+category=Raster
+tags=hydrology,DEM,D8,watershed,drainage,headwaters,hidrologia,bacias
+experimental=True
+deprecated=False
+hasProcessingProvider=False
+changelog=0.4.7 - Adds a project icon, bilingual catalog metadata, documentation and license.
+    0.4.6 - Adds the 500-cell preset for one-arcsecond DEMs.

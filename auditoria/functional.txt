@@ -1,0 +1,21 @@
+automatico (1, 1, 110) 1
+plano (21, 21, 10) 21
+bifurcado (52, 2, 5) 33
+depressao (1, 1, 110) 1
+nodata (64, 3, 3) 44
+graus (64, 3, 3) 44
+Resolução do MDE: 30 × 30 m
+Limiar mínimo: 1 célula — rede mais detalhada.
+Limiar automático: 500 células — padrão para 30 × 30 m.
+Limiar máximo: 2.624 células — maior valor que ainda gera um trecho.
+2 trechos, 2 bacias e 2 nascentes. Limiar automático: 500 células.
+/tmp/hidroextrator_7fb9xt27/hidrografia.gpkg
+Resolução do MDE: 0,0003 × 0,0003 °
+Limiar mínimo: 1 célula — rede mais detalhada.
+Limiar automático: 10 células — estimativa por Otsu.
+Limiar máximo: 109 células — maior valor que ainda gera um trecho.
+65 0.0002777777777777778 0.0002777777777777778 500 5184 padrão para 1″ × 1″
+11 0.00027778 0.00027778 210 210 padrão para 1″ × 1″; 500 reduzido ao máximo deste MDE
+65 0.0002777777777777778 0.0008333333333333334 12 5184 estimativa por Otsu
+65 0.0008333333333333334 0.0008333333333333334 12 5184 estimativa por Otsu
+3 bacias, divisa escalonada, enclave, ponto triplo, furo NoData: cobertura idêntica, sem sobreposição; 3 trechos com nó comum preservado.
